@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@theme {
+  --color-cream:#F5F3EE; --color-lavender:#E8E2F4; --color-purple:#7055C8;
+  --color-orange:#E9A46A; --color-ink:#25242A;
+  --font-display:"Bricolage Grotesque",system-ui,sans-serif;
+  --font-sans:"Figtree",system-ui,sans-serif;
+}
+body { @apply bg-cream text-ink font-sans text-lg leading-relaxed overflow-x-hidden; }
+h1,h2,h3 { @apply font-display font-extrabold leading-[1.02] tracking-tight; }
+.clay { @apply rounded-[2rem] bg-white;
+  box-shadow:14px 18px 40px rgb(80 60 130/.16), inset -6px -6px 14px rgb(112 85 200/.10), inset 6px 6px 14px #fff; }
+.blob { @apply absolute rounded-full pointer-events-none;
+  box-shadow:inset -12px -14px 24px rgb(0 0 0/.14), inset 12px 14px 24px rgb(255 255 255/.55), 0 24px 40px rgb(80 60 130/.22); }
+.btn { @apply inline-block rounded-full px-7 py-3.5 font-semibold transition;
+  box-shadow:6px 8px 18px rgb(80 60 130/.25), inset -3px -4px 8px rgb(0 0 0/.12), inset 3px 4px 8px rgb(255 255 255/.4); }
+.btn:hover { transform:translateY(-3px); }
+.btn:active { transform:translateY(1px); }
+:focus-visible { outline:3px solid var(--color-purple); outline-offset:3px; }
+section { @apply px-6 py-24 md:py-32; }
